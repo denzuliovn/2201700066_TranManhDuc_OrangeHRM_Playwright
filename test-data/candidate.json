@@ -1,0 +1,48 @@
+{
+  "validCandidates": [
+    {
+      "description": "Them ung vien voi thong tin bat buoc",
+      "firstName": "Nguyen",
+      "lastName": "Van A",
+      "email": "nguyenvana@example.com",
+      "expectedResult": "success"
+    },
+    {
+      "description": "Them ung vien voi day du thong tin",
+      "firstName": "Tran",
+      "middleName": "Thi",
+      "lastName": "Bich",
+      "email": "tranbich@example.com",
+      "contactNumber": "0901234567",
+      "keywords": "playwright, testing, QA",
+      "notes": "Ung vien duoc them boi Playwright automation",
+      "expectedResult": "success"
+    }
+  ],
+  "invalidCandidates": [
+    {
+      "description": "Bo trong tat ca cac truong bat buoc",
+      "firstName": "",
+      "lastName": "",
+      "email": "",
+      "expectedResult": "failure",
+      "expectedError": "Required"
+    },
+    {
+      "description": "Nhap email khong hop le",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "invalid-email",
+      "expectedResult": "failure",
+      "expectedError": "Expected format: admin@example.com"
+    },
+    {
+      "description": "Bo trong ho (Last Name)",
+      "firstName": "Test",
+      "lastName": "",
+      "email": "test@example.com",
+      "expectedResult": "failure",
+      "expectedError": "Required"
+    }
+  ]
+}

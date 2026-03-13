@@ -1,0 +1,44 @@
+{
+  "validAssign": [
+    {
+      "description": "Gan nghi phep CAN - Personal cho nhan vien",
+      "employeeName": "a",
+      "leaveType": "CAN - Personal",
+      "fromDate": "2026-25-03",
+      "toDate": "2026-25-03",
+      "comment": "Nghi phep ca nhan - gan boi Admin",
+      "expectedResult": "success"
+    },
+    {
+      "description": "Gan nghi phep US - Vacation cho nhan vien",
+      "employeeName": "a",
+      "leaveType": "US - Vacation",
+      "fromDate": "2026-26-03",
+      "toDate": "2026-27-03",
+      "comment": "Nghi phep du lich - gan boi Manager",
+      "expectedResult": "success"
+    }
+  ],
+  "invalidAssign": [
+    {
+      "description": "Khong chon nhan vien",
+      "employeeName": "",
+      "leaveType": "CAN - Personal",
+      "fromDate": "2026-25-03",
+      "toDate": "2026-25-03",
+      "comment": "",
+      "expectedResult": "failure",
+      "expectedError": "Required"
+    },
+    {
+      "description": "Khong chon ngay",
+      "employeeName": "a",
+      "leaveType": "CAN - Personal",
+      "fromDate": "",
+      "toDate": "",
+      "comment": "",
+      "expectedResult": "failure",
+      "expectedError": "Required"
+    }
+  ]
+}

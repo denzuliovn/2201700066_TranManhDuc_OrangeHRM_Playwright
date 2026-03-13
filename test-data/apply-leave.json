@@ -1,0 +1,40 @@
+{
+  "validApply": [
+    {
+      "description": "Xin nghi phep CAN - Personal",
+      "leaveType": "CAN - Personal",
+      "fromDate": "2026-28-03",
+      "toDate": "2026-28-03",
+      "comment": "Xin nghi phep ca nhan 1 ngay",
+      "expectedResult": "success"
+    },
+    {
+      "description": "Xin nghi phep US - Vacation nhieu ngay",
+      "leaveType": "US - Vacation",
+      "fromDate": "2026-30-03",
+      "toDate": "2026-31-03",
+      "comment": "Xin nghi phep du lich 2 ngay",
+      "expectedResult": "success"
+    }
+  ],
+  "invalidApply": [
+    {
+      "description": "Khong chon loai nghi phep",
+      "leaveType": "",
+      "fromDate": "2026-28-03",
+      "toDate": "2026-28-03",
+      "comment": "",
+      "expectedResult": "failure",
+      "expectedError": "Required"
+    },
+    {
+      "description": "Khong chon ngay bat dau",
+      "leaveType": "CAN - Personal",
+      "fromDate": "",
+      "toDate": "",
+      "comment": "",
+      "expectedResult": "failure",
+      "expectedError": "Required"
+    }
+  ]
+}
